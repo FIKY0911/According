@@ -1,0 +1,100 @@
+:root {
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --primary: #222;
+  --gray: #757575;
+  --border: #e5e5e5;
+  --bg-hover: #f5f5f5;
+  --bg-content: #fff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  background: #fafafa;
+}
+
+.accordion-wrapper {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.accordion-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--primary);
+}
+
+.accordion-item {
+  background: var(--bg-content);
+  border: 1px solid var(--border);
+  margin-bottom: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.accordion-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.accordion-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  background: var(--bg-content);
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--primary);
+  transition: background 0.2s ease;
+}
+
+.accordion-button:hover {
+  background: var(--bg-hover);
+}
+
+.accordion-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--bg-hover);
+  color: var(--gray);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.accordion-button.active .accordion-icon {
+  background: var(--primary);
+  color: #fff;
+}
+
+.accordion-content {
+  padding: 0 20px 20px;
+  background: var(--bg-content);
+  color: var(--gray);
+  line-height: 1.6;
+  font-size: 14px;
+  border-top: 1px solid var(--border);
+}

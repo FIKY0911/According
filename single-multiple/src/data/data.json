@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "question": "What is React?",
+        "answer": "React is a JavaScript library for building user interfaces."
+    },
+    {
+        "id": 2,
+        "question": "What are components in React?",
+        "answer": "Components are the building blocks of a React application's UI. They describe a part of the user interface."
+    },
+    {
+        "id": 3,
+        "question": "What is JSX?",
+        "answer": "JSX is a syntax extension for JavaScript that looks similar to XML or HTML and is used with React to describe what the UI should look like."
+    },
+    {
+        "id": 4,
+        "question": "What are props in React?",
+        "answer": "Props (short for properties) are read-only attributes used to pass data from a parent component to a child component."
+    }
+]
